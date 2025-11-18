@@ -1,0 +1,2 @@
+<?xml version='1.0' encoding='utf-8'?>
+<annotation><folder>cats1</folder><filename>cat.421.jpg</filename><path>/content/drive/MyDrive/datasets/cat_face/images_nokori/cats1/cat.421.jpg</path><source><database>Unknown</database></source><size><width>339</width><height>260</height><depth>3</depth></size><segmented>0</segmented><object><name>cat</name><pose>Unspecified</pose><truncated>0</truncated><difficult>0</difficult><bndbox><xmin>86</xmin><ymin>12</ymin><xmax>290</xmax><ymax>235</ymax></bndbox></object></annotation>

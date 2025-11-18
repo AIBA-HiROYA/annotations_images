@@ -1,0 +1,26 @@
+<annotation>
+	<folder>cats1</folder>
+	<filename>cat.216.jpg</filename>
+	<path>C:\Users\hiro4\OneDrive\ドキュメント\annotations_images\annotations_images\annotation_images_aiba\cats1\cat.216.jpg</path>
+	<source>
+		<database>Unknown</database>
+	</source>
+	<size>
+		<width>480</width>
+		<height>411</height>
+		<depth>3</depth>
+	</size>
+	<segmented>0</segmented>
+	<object>
+		<name>cat</name>
+		<pose>Unspecified</pose>
+		<truncated>0</truncated>
+		<difficult>0</difficult>
+		<bndbox>
+			<xmin>36</xmin>
+			<ymin>7</ymin>
+			<xmax>236</xmax>
+			<ymax>182</ymax>
+		</bndbox>
+	</object>
+</annotation>
